@@ -1,0 +1,55 @@
+body {
+  background: black;
+  color: #00ffd5;
+  font-family: monospace;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+.hint {
+  color: #ffd166;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ff4d6d;
+  border: none;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#message {
+  margin-top: 40px;
+  font-size: 18px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+/* 💓 Heartbeat */
+.heart {
+  font-size: 30px;
+  color: red;
+  animation: beat 1s infinite;
+  margin-top: 20px;
+  display: none;
+}
+
+@keyframes beat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.2); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
